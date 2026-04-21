@@ -1,0 +1,7 @@
+paths:
+  bundle_root: data/bundles
+  work_root: data/work
+obsidian:
+  enabled: false
+  vault_root: ""
+  raw_root: Atlas/raw/papers

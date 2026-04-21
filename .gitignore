@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environments and caches
+.venv/
+.cache/
+.DS_Store
+
+# Local outputs
+data/
+
+# Local machine config
+atlas_forge.local.yaml
+
+# OMX: ignore everything by default, then whitelist the durable task artifacts
+.omx/*
+!.omx/context/
+.omx/context/*
+!.omx/context/github-upload-readiness-20260415T073333Z.md
+!.omx/plans/
+.omx/plans/*
+!.omx/plans/prd-github-upload-readiness.md
+!.omx/plans/test-spec-github-upload-readiness.md
+!.omx/specs/
+.omx/specs/*
+!.omx/specs/deep-interview-github-upload-readiness.md
+!.omx/project-memory.json
+.omx/
